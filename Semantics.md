@@ -32,5 +32,5 @@
 ### Numeric quantifier
 * `(\num_of int i; P(i); Q(i))` cardinality of i for which P and Q are true
 
-## Complete outline
+## General outline of JML specification
 ![](https://i.imgur.com/rgp904e.png)
