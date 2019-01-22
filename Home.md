@@ -1,0 +1,3 @@
+# Introduction
+The Java Modeling Language (JML) is a specification language for Java programs that follows the design by contract paradigm. Specifications are written as Java annotation comments to the source files.
+This is a slightly different version than the original language, adapted to the needs of the Software Engineering 1 course at Politecnico di Milano in the bachelor degree. One can find notes regarding the language in the following sections.
